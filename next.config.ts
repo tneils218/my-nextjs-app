@@ -9,10 +9,9 @@ export default withSentryConfig(nextConfig, {
   // For all available options, see:
   // https://www.npmjs.com/package/@sentry/webpack-plugin#options
 
-  org: "sentry",
+  org: "bdrd",
 
-  project: "custom-replay",
-  sentryUrl: "https://sentry.cdtox.com/",
+  project: "test-demo",
 
   // Only print logs for uploading source maps in CI
   silent: !process.env.CI,

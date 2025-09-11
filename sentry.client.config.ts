@@ -1,7 +1,7 @@
 import * as Sentry from "@sentry/nextjs";
 
 Sentry.init({
-  dsn: "https://f8aea4d1b50e27d9dd711c4a3d157d44@sentry.cdtox.com/3",
+  dsn: "https://10100361a90154d361ae055c03fae758@o4509399898980352.ingest.us.sentry.io/4509984371376128",
 
   integrations: [Sentry.replayIntegration()],
   // Session Replay
